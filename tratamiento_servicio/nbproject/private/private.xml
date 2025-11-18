@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/Users/Steven/Documents/Estudio/Arquitectura%20de%20Software/tratamiento_servicio/src/java/dao/conexion/DatabaseConnection.java</file>
+            <file>file:/C:/Users/Steven/Documents/Estudio/Arquitectura%20de%20Software/tratamiento_servicio/src/java/dao/conexion/PostgreConnection.java</file>
+            <file>file:/C:/Users/Steven/Documents/Estudio/Arquitectura%20de%20Software/tratamiento_servicio/src/java/dao/TratamientoDaoPostgre.java</file>
+            <file>file:/C:/Users/Steven/Documents/Estudio/Arquitectura%20de%20Software/tratamiento_servicio/src/java/dao/TratamientoDao.java</file>
+            <file>file:/C:/Users/Steven/Documents/Estudio/Arquitectura%20de%20Software/tratamiento_servicio/src/java/repositorio/TratamientoRepository.java</file>
+            <file>file:/C:/Users/Steven/Documents/Estudio/Arquitectura%20de%20Software/tratamiento_servicio/src/java/servicio/serviceImpl/TratamientoServiceImpl.java</file>
+            <file>file:/C:/Users/Steven/Documents/Estudio/Arquitectura%20de%20Software/tratamiento_servicio/src/java/presentacion/TratamientoServlet.java</file>
+            <file>file:/C:/Users/Steven/Documents/Estudio/Arquitectura%20de%20Software/tratamiento_servicio/src/java/factory/DatabaseConnectionFactory.java</file>
+            <file>file:/C:/Users/Steven/Documents/Estudio/Arquitectura%20de%20Software/tratamiento_servicio/src/java/factory/TratamientoDaoFactory.java</file>
+            <file>file:/C:/Users/Steven/Documents/Estudio/Arquitectura%20de%20Software/tratamiento_servicio/src/java/dao/conexion/MongoConnection.java</file>
+            <file>file:/C:/Users/Steven/Documents/Estudio/Arquitectura%20de%20Software/tratamiento_servicio/src/java/dao/conexion/MysqlConnection.java</file>
+            <file>file:/C:/Users/Steven/Documents/Estudio/Arquitectura%20de%20Software/tratamiento_servicio/web/META-INF/context.xml</file>
+            <file>file:/C:/Users/Steven/Documents/Estudio/Arquitectura%20de%20Software/tratamiento_servicio/src/java/dao/TratamientoDaoMysql.java</file>
+        </group>
+    </open-files>
+</project-private>

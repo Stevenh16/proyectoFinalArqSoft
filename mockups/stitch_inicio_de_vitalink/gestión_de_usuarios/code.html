@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>VitaLink - Gestión de Usuarios</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#3A7DFF", // Azul corporativo
+                        "background-light": "#F8F9FA",
+                        "background-dark": "#101922",
+                        "text-light": "#333333",
+                        "text-dark": "#E0E0E0",
+                        "border-light": "#E0E0E0",
+                        "border-dark": "#333F4C",
+                        "card-light": "#FFFFFF",
+                        "card-dark": "#1A2530",
+                        "success": "#28A745",
+                        "danger": "#DC3545",
+                        "warning": "#FFC107",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "1rem",
+                        "lg": "1.5rem",
+                        "xl": "2rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            font-size: 20px;
+        }
+    </style>
+</head>
+<body class="font-display bg-background-light dark:bg-background-dark text-text-light dark:text-text-dark">
+<div class="relative flex h-auto min-h-screen w-full flex-col">
+<div class="layout-container flex h-full grow flex-col">
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-border-light dark:border-border-dark px-6 md:px-10 lg:px-20 py-4 bg-card-light dark:bg-card-dark">
+<div class="flex items-center gap-4 text-text-light dark:text-text-dark">
+<div class="text-primary text-3xl">
+<svg class="h-8 w-8" fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M36.7273 44C33.9891 44 31.6043 39.8386 30.3636 33.69C29.123 39.8386 26.7382 44 24 44C21.2618 44 18.877 39.8386 17.6364 33.69C16.3957 39.8386 14.0109 44 11.2727 44C7.25611 44 4 35.0457 4 24C4 12.9543 7.25611 4 11.2727 4C14.0109 4 16.3957 8.16144 17.6364 14.31C18.877 8.16144 21.2618 4 24 4C26.7382 4 29.123 8.16144 30.3636 14.31C31.6043 8.16144 33.9891 4 36.7273 4C40.7439 4 44 12.9543 44 24C44 35.0457 40.7439 44 36.7273 44Z" fill="currentColor"></path>
+</svg>
+</div>
+<h2 class="text-xl font-bold">VitaLink</h2>
+</div>
+<div class="flex items-center gap-4">
+<p class="hidden sm:block text-sm font-medium">Elena Rodríguez</p>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10" data-alt="Foto de perfil del administrador Elena Rodríguez" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDQVDSnNxG_yPmjAwpbtlHQSYnIi5rAoKLe0DbMyDdp7p_ipTom1s8fVZeg1Tlt7Rm6inV4UMW75X7XEGnAS_V73jM9wpsuZmLiZxDB7CC5TjZq67izhjIdOM_G2yrESc8cSjdrnFJ4t0UbivI7dSvPUcz47qlEPwVoUxc40l-TrUwgUpJQouusiF01ne9wq7bLt2WBwWoQRRoUafNwRKqsn_NR9ZwALrnN8rDpBMN-onT5xpnNP8mErF0Q_vUFnMIBTG3CNW96XiE");'></div>
+</div>
+</header>
+<main class="flex-1 px-6 md:px-10 lg:px-20 py-8">
+<div class="mx-auto flex w-full max-w-7xl flex-col gap-8">
+<div class="flex flex-wrap items-center justify-between gap-6">
+<div class="flex items-center gap-4">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-16" data-alt="Foto de perfil del administrador Elena Rodríguez" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuChQQIzp2aJGzcq7E_RWs2KyZw6I2jCoYFNNTbzfrag4XgKjWs5DB87q59WYwqR_97PzLkEDSlPWthr41AQEGNWmuo8u9ok9mYbPYMpxWCzANhord7sdBo-Pllc1ljrtdl19v1kReau6n4qTXxGImc4n726a3Q3Xdu5532w-XF1qI-joacNx963A6MAldhbPU-bjqM_euC5tjMMqwPdHYgxHIv3Sc38nkI4lOZyHdm5aPjfWNsXyEFOShrsTUiPEYmseGS5mIeL8Sw");'></div>
+<div>
+<h1 class="text-3xl font-black leading-tight tracking-tight text-text-light dark:text-text-dark">Gestión de Usuarios</h1>
+<p class="text-base font-normal text-slate-500 dark:text-slate-400">Panel de Administrador</p>
+</div>
+</div>
+<div class="flex flex-wrap gap-3">
+<button class="flex min-w-[84px] cursor-pointer items-center justify-center gap-2 overflow-hidden rounded-full h-11 px-5 bg-primary text-white text-sm font-bold">
+<span class="material-symbols-outlined">person_add</span>
+<span class="truncate">Registrar Usuario</span>
+</button>
+</div>
+</div>
+<div class="flex flex-col gap-6 rounded-lg bg-card-light dark:bg-card-dark p-6 border border-border-light dark:border-border-dark">
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+<div>
+<h2 class="text-xl font-bold">Usuarios Registrados</h2>
+<p class="text-sm text-slate-500 dark:text-slate-400">Visualiza, edita y gestiona todos los usuarios del sistema.</p>
+</div>
+<div class="flex-1 min-w-0 max-w-md">
+<label class="flex flex-col h-11 w-full">
+<div class="flex w-full flex-1 items-stretch rounded-full h-full">
+<div class="text-slate-500 dark:text-slate-400 flex border-none bg-slate-100 dark:bg-slate-800 items-center justify-center pl-4 rounded-l-full border-r-0">
+<span class="material-symbols-outlined">search</span>
+</div>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-full text-text-light dark:text-text-dark focus:outline-0 focus:ring-2 focus:ring-primary/50 border-none bg-slate-100 dark:bg-slate-800 h-full placeholder:text-slate-500 dark:placeholder:text-slate-400 px-4 rounded-l-none border-l-0 pl-2 text-sm font-normal" placeholder="Buscar por nombre, correo o rol" value=""/>
+</div>
+</label>
+</div>
+</div>
+<div class="flex flex-wrap gap-2">
+<button class="flex h-9 shrink-0 items-center justify-center gap-x-2 rounded-full bg-primary/20 dark:bg-primary/30 text-primary dark:text-white px-4">
+<p class="text-sm font-medium leading-normal">Todos</p>
+</button>
+<button class="flex h-9 shrink-0 items-center justify-center gap-x-2 rounded-full bg-slate-100 dark:bg-slate-800 px-4 hover:bg-slate-200 dark:hover:bg-slate-700">
+<p class="text-sm font-medium leading-normal">Paciente</p>
+</button>
+<button class="flex h-9 shrink-0 items-center justify-center gap-x-2 rounded-full bg-slate-100 dark:bg-slate-800 px-4 hover:bg-slate-200 dark:hover:bg-slate-700">
+<p class="text-sm font-medium leading-normal">Familiar</p>
+</button>
+<button class="flex h-9 shrink-0 items-center justify-center gap-x-2 rounded-full bg-slate-100 dark:bg-slate-800 px-4 hover:bg-slate-200 dark:hover:bg-slate-700">
+<p class="text-sm font-medium leading-normal">Donante</p>
+</button>
+<button class="flex h-9 shrink-0 items-center justify-center gap-x-2 rounded-full bg-slate-100 dark:bg-slate-800 px-4 hover:bg-slate-200 dark:hover:bg-slate-700">
+<p class="text-sm font-medium leading-normal">Hospital</p>
+</button>
+<button class="flex h-9 shrink-0 items-center justify-center gap-x-2 rounded-full bg-slate-100 dark:bg-slate-800 px-4 hover:bg-slate-200 dark:hover:bg-slate-700">
+<p class="text-sm font-medium leading-normal">Administrador</p>
+</button>
+</div>
+<div class="overflow-x-auto">
+<table class="w-full">
+<thead>
+<tr class="border-b border-border-light dark:border-border-dark">
+<th class="px-4 py-3 text-left text-sm font-medium text-slate-500 dark:text-slate-400">Usuario</th>
+<th class="px-4 py-3 text-left text-sm font-medium text-slate-500 dark:text-slate-400">Rol</th>
+<th class="px-4 py-3 text-left text-sm font-medium text-slate-500 dark:text-slate-400">Estado</th>
+<th class="px-4 py-3 text-left text-sm font-medium text-slate-500 dark:text-slate-400">Fecha de Registro</th>
+<th class="px-4 py-3 text-left text-sm font-medium text-slate-500 dark:text-slate-400">Acciones</th>
+</tr>
+</thead>
+<tbody>
+<tr class="border-b border-border-light dark:border-border-dark">
+<td class="px-4 py-3">
+<div class="flex items-center gap-3">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full w-10" data-alt="Avatar de Ana García" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDqLb3CoSKTOZsVnmuNH0tiP9q7AjFG1xNESs0Z9BL-JQL3f6ceU5EtAYfqpSmRifmXPP5R5JkbBummfA3FlROXmDCExwZtlCiHDN0v7SioXud6YudYLd8ylAcKItKNe5Ry1SMcPSfVksEAC90cz44HJ3e3IPzHSMZ6ryGn-jq00fCbdXRAqMEoZmJrTFIC7LRD16BhAj_axT2o886Acz9FSvdXYXyqsTIdS6d81Q6OLw-zHyUEb9gGt2xiOz3n3fAotT1OYE-BIDU");'></div>
+<div>
+<div class="font-medium">Ana García</div>
+<div class="text-sm text-slate-500 dark:text-slate-400">ana.garcia@example.com</div>
+</div>
+</div>
+</td>
+<td class="px-4 py-3">
+<span class="inline-flex items-center rounded-full bg-blue-100 dark:bg-blue-900/50 px-3 py-1 text-xs font-semibold text-blue-800 dark:text-blue-300">Paciente</span>
+</td>
+<td class="px-4 py-3">
+<span class="inline-flex items-center rounded-full bg-success/20 px-3 py-1 text-xs font-semibold text-success dark:text-green-400">Activo</span>
+</td>
+<td class="px-4 py-3 text-slate-600 dark:text-slate-300">15/03/2023</td>
+<td class="px-4 py-3">
+<div class="flex items-center gap-2">
+<button class="flex size-9 items-center justify-center rounded-full hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-600 dark:text-slate-300">
+<span class="material-symbols-outlined">edit</span>
+</button>
+<button class="flex size-9 items-center justify-center rounded-full hover:bg-danger/10 text-danger">
+<span class="material-symbols-outlined">delete</span>
+</button>
+</div>
+</td>
+</tr>
+<tr class="border-b border-border-light dark:border-border-dark">
+<td class="px-4 py-3">
+<div class="flex items-center gap-3">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full w-10" data-alt="Avatar de Carlos Rodríguez" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBfde8mtdlGhZd1O1Rs9hCDk4uDnWJ10hEC01YzZkHG2FzNSWvhxtJYApaSJXoCQ2ZM2OSH1NztbUn7P_dQZijXhgGOkta5ZI_EosK_ar5fMT3p9Z6v8tKnf0ZKuhbMV8EzwZgRc2I0kdyfiy4uTMLhmI4GPlPcE2Nbms2fC_wDJpnnAkJfFRrp_VZErUB6RowDtodjYNXj2h3Gzvhv-Qx75G-1wlkzihtSCAaO-M6Ie5EpD2uXLD5dmoFZ0tPk5mu0QIbtnfA5R4Y");'></div>
+<div>
+<div class="font-medium">Carlos Rodríguez</div>
+<div class="text-sm text-slate-500 dark:text-slate-400">carlos.r@example.com</div>
+</div>
+</div>
+</td>
+<td class="px-4 py-3">
+<span class="inline-flex items-center rounded-full bg-purple-100 dark:bg-purple-900/50 px-3 py-1 text-xs font-semibold text-purple-800 dark:text-purple-300">Donante</span>
+</td>
+<td class="px-4 py-3">
+<span class="inline-flex items-center rounded-full bg-success/20 px-3 py-1 text-xs font-semibold text-success dark:text-green-400">Activo</span>
+</td>
+<td class="px-4 py-3 text-slate-600 dark:text-slate-300">22/04/2023</td>
+<td class="px-4 py-3">
+<div class="flex items-center gap-2">
+<button class="flex size-9 items-center justify-center rounded-full hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-600 dark:text-slate-300">
+<span class="material-symbols-outlined">edit</span>
+</button>
+<button class="flex size-9 items-center justify-center rounded-full hover:bg-danger/10 text-danger">
+<span class="material-symbols-outlined">delete</span>
+</button>
+</div>
+</td>
+</tr>
+<tr class="border-b border-border-light dark:border-border-dark">
+<td class="px-4 py-3">
+<div class="flex items-center gap-3">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full w-10" data-alt="Avatar de Hospital Central" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBqBAy1gJ-dWwuboW18GZphT_1sp2PLGX0vqlXljG77Fqm3QGs2JHiNvSoH8WB5GVJRqOY8-2jQ1z2_57cSBesh9ZNHMdzb84ciCAn-bkbLXp1w0cibm_iYyJlRKn7OoZsOZIbZ6nLw_2gr2_OX5l8ZBvOBQTraNNmOO0cCbPw8-084iNlL2OtSQrV7nv0UfrvOw8jB1n7eqAQL8kQObpqFKmp4V-WdnKp7zpFLn5n1hEl5BjizF6TPFCZESRaz42JSvsKwEbQMiqw");'></div>
+<div>
+<div class="font-medium">Hospital Central</div>
+<div class="text-sm text-slate-500 dark:text-slate-400">contacto@hcentral.org</div>
+</div>
+</div>
+</td>
+<td class="px-4 py-3">
+<span class="inline-flex items-center rounded-full bg-green-100 dark:bg-green-900/50 px-3 py-1 text-xs font-semibold text-green-800 dark:text-green-300">Hospital</span>
+</td>
+<td class="px-4 py-3">
+<span class="inline-flex items-center rounded-full bg-warning/20 px-3 py-1 text-xs font-semibold text-warning-600 dark:text-yellow-400">Pendiente</span>
+</td>
+<td class="px-4 py-3 text-slate-600 dark:text-slate-300">10/01/2023</td>
+<td class="px-4 py-3">
+<div class="flex items-center gap-2">
+<button class="flex size-9 items-center justify-center rounded-full hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-600 dark:text-slate-300">
+<span class="material-symbols-outlined">edit</span>
+</button>
+<button class="flex size-9 items-center justify-center rounded-full hover:bg-danger/10 text-danger">
+<span class="material-symbols-outlined">delete</span>
+</button>
+</div>
+</td>
+</tr>
+<tr>
+<td class="px-4 py-3">
+<div class="flex items-center gap-3">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full w-10" data-alt="Avatar de Juan Pérez" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDV-3Qf93PWqvvi7prNQChJrit3oWiQYwM_kVGVgZWWqaTwsDm--X_4iYSoKFxeLbkxxTgeG5HjzpvTF_Y0W2fo3rr5An7-p4ki8cU6hJDZXx_8Un8qRwk297K7W-_R83_o1TuBsJemko3Suw_4-BwmmCj7Xlgqq1g5sAAV01W0saD4wtL7LJebj-N_n2FRxVv9Uble08NW4T0AdxbNaxTd_UVe6sCwavpDWNiwxnU4Wg5i3ao7C4GnsuSAlZEHa4R74Tr0fcCx93w");'></div>
+<div>
+<div class="font-medium">Juan Pérez</div>
+<div class="text-sm text-slate-500 dark:text-slate-400">juan.perez@example.com</div>
+</div>
+</div>
+</td>
+<td class="px-4 py-3">
+<span class="inline-flex items-center rounded-full bg-orange-100 dark:bg-orange-900/50 px-3 py-1 text-xs font-semibold text-orange-800 dark:text-orange-300">Familiar</span>
+</td>
+<td class="px-4 py-3">
+<span class="inline-flex items-center rounded-full bg-danger/20 px-3 py-1 text-xs font-semibold text-danger dark:text-red-400">Inactivo</span>
+</td>
+<td class="px-4 py-3 text-slate-600 dark:text-slate-300">05/06/2023</td>
+<td class="px-4 py-3">
+<div class="flex items-center gap-2">
+<button class="flex size-9 items-center justify-center rounded-full hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-600 dark:text-slate-300">
+<span class="material-symbols-outlined">edit</span>
+</button>
+<button class="flex size-9 items-center justify-center rounded-full hover:bg-danger/10 text-danger">
+<span class="material-symbols-outlined">delete</span>
+</button>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="flex flex-col sm:flex-row items-center justify-between pt-4 gap-4">
+<p class="text-sm text-slate-500 dark:text-slate-400">Mostrando 1-4 de 25 usuarios</p>
+<div class="flex items-center gap-2">
+<button class="flex h-9 items-center justify-center rounded-full px-4 text-sm font-medium hover:bg-slate-100 dark:hover:bg-slate-800 disabled:opacity-50" disabled="">Anterior</button>
+<button class="flex size-9 items-center justify-center rounded-full text-sm font-medium bg-primary/20 dark:bg-primary/30 text-primary dark:text-white">1</button>
+<button class="flex size-9 items-center justify-center rounded-full text-sm font-medium hover:bg-slate-100 dark:hover:bg-slate-800">2</button>
+<button class="flex size-9 items-center justify-center rounded-full text-sm font-medium hover:bg-slate-100 dark:hover:bg-slate-800">3</button>
+<button class="flex h-9 items-center justify-center rounded-full px-4 text-sm font-medium hover:bg-slate-100 dark:hover:bg-slate-800">Siguiente</button>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+</div>
+
+</body></html>

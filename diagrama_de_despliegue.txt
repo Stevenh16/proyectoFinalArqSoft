@@ -1,0 +1,51 @@
+@startuml
+actor Usuario
+node "navegador_usuario" {
+    artifact "React App (static JS/CSS/HTML)"
+}
+
+node "front_server (Node.js)" {
+    artifact "Build React"
+}
+
+node "API gateway (Tomcat)"{
+   component ApiGatewayServlet
+}
+
+node "Backend server 1 (Tomcat)"{
+   component AuthService
+   component UsuarioService
+   component NotificacionService
+   component EntidadSaludService
+   component VerificacionService
+}
+
+node "Backend server 2 (Tomcat)"{
+   component CampañaService
+   component DonacionService
+   component TratamientoService
+   component ComentarioService
+   component ReporteService
+}
+
+node "PostgreSQL server"{
+   database Usuarios
+   database EntidadesDeSalud
+   database Notificaciones
+   database Verificaciones
+   database Tratamientos
+   database Campañas
+   database Donaciones
+   database Tratamientos
+   database Comentarios
+   database Reportes
+}
+
+Usuario ..> navegador_usuario : <<uses>>
+"API gateway (Tomcat)" ..> "Backend server 1 (Tomcat)" : <<HTTP>>
+"API gateway (Tomcat)" ..> "Backend server 2 (Tomcat)" : <<HTTP>>
+navegador_usuario ..> "front_server (Node.js)" : <<HTTPS>>
+"front_server (Node.js)" ..> "API gateway (Tomcat)" : <<HTTPS>>
+"Backend server 1 (Tomcat)" ..> "PostgreSQL server" : <<TCP/IP>>
+"Backend server 2 (Tomcat)" ..> "PostgreSQL server" : <<TCP/IP>>
+@enduml

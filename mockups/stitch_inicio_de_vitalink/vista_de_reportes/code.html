@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>VitaLink - Gestión de Reportes</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#137fec",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101922",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans", "Noto Sans", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "1rem",
+                        "lg": "2rem",
+                        "xl": "3rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+</head>
+<body class="font-display">
+<div class="relative flex h-auto min-h-screen w-full flex-col bg-background-light dark:bg-background-dark group/design-root overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<div class="flex flex-1 justify-center py-5">
+<div class="layout-content-container flex flex-col w-full max-w-5xl flex-1 px-4 md:px-0">
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-gray-200 dark:border-gray-700 px-6 md:px-10 py-3">
+<div class="flex items-center gap-4 text-slate-900 dark:text-slate-50">
+<div class="size-6 text-primary">
+<svg fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M36.7273 44C33.9891 44 31.6043 39.8386 30.3636 33.69C29.123 39.8386 26.7382 44 24 44C21.2618 44 18.877 39.8386 17.6364 33.69C16.3957 39.8386 14.0109 44 11.2727 44C7.25611 44 4 35.0457 4 24C4 12.9543 7.25611 4 11.2727 4C14.0109 4 16.3957 8.16144 17.6364 14.31C18.877 8.16144 21.2618 4 24 4C26.7382 4 29.123 8.16144 30.3636 14.31C31.6043 8.16144 33.9891 4 36.7273 4C40.7439 4 44 12.9543 44 24C44 35.0457 40.7439 44 36.7273 44Z" fill="currentColor"></path>
+</svg>
+</div>
+<h2 class="text-slate-900 dark:text-slate-50 text-lg font-bold leading-tight tracking-[-0.015em]">VitaLink</h2>
+</div>
+<div class="hidden md:flex flex-1 justify-end gap-8">
+<div class="flex items-center gap-9">
+<a class="text-slate-800 dark:text-slate-200 text-sm font-medium leading-normal hover:text-primary dark:hover:text-primary" href="#">Dashboard</a>
+<a class="text-slate-800 dark:text-slate-200 text-sm font-medium leading-normal hover:text-primary dark:hover:text-primary" href="#">Campañas</a>
+<a class="text-slate-800 dark:text-slate-200 text-sm font-medium leading-normal hover:text-primary dark:hover:text-primary" href="#">Donaciones</a>
+<a class="text-primary dark:text-primary text-sm font-bold leading-normal" href="#">Reportes</a>
+</div>
+<div class="flex items-center gap-2">
+<button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-10 bg-gray-200 dark:bg-gray-700/50 text-slate-800 dark:text-slate-200 gap-2 text-sm font-bold leading-normal tracking-[0.015em] min-w-0 px-2.5 hover:bg-gray-300 dark:hover:bg-gray-600">
+<span class="material-symbols-outlined text-xl">notifications</span>
+</button>
+<button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-10 bg-gray-200 dark:bg-gray-700/50 text-slate-800 dark:text-slate-200 gap-2 text-sm font-bold leading-normal tracking-[0.015em] min-w-0 px-2.5 hover:bg-gray-300 dark:hover:bg-gray-600">
+<span class="material-symbols-outlined text-xl">settings</span>
+</button>
+</div>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10" data-alt="User profile picture" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDJWQitkscwZ4BXRn1VpWNFa0ZFkcgKfYdj2dKA8y74aZ7TuPBob26G5uS-Mrv00nGlP-vj2RmPdAkEqRaDStPLcSQ5ZYtt_HwmH1WV7SfjWqtWjj3eD1C19mOnkxgm1lzDgzm5AIKAc0v2Z0pyVXmRFGk_0phIYdK0Di0_oZfAR_rHaXyRHW-6ITUjtC2kiyoX07qlPeKoMFriKjgp9OnShG2r6EHDbFeIbfjv8iwm8ZHysBR5-n_gTadNJh5ptZuFyu5w3P1Q89U");'></div>
+</div>
+<button class="flex md:hidden max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-10 bg-gray-200 dark:bg-gray-700/50 text-slate-800 dark:text-slate-200 gap-2 text-sm font-bold leading-normal tracking-[0.015em] min-w-0 px-2.5">
+<span class="material-symbols-outlined text-2xl">menu</span>
+</button>
+</header>
+<main class="flex-1 pt-8 md:pt-12">
+<div class="space-y-8">
+<div class="flex flex-wrap justify-between gap-4 p-4 items-center">
+<p class="text-slate-900 dark:text-slate-50 text-4xl font-black leading-tight tracking-[-0.033em] min-w-72">Reportes (Admin)</p>
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-10 px-4 bg-gray-200 dark:bg-gray-700/50 text-slate-800 dark:text-slate-200 text-sm font-bold leading-normal tracking-[0.015em] gap-2 hover:bg-gray-300 dark:hover:bg-gray-600">
+<span class="material-symbols-outlined text-lg">arrow_back</span>
+<span class="truncate">Volver</span>
+</button>
+</div>
+<div class="p-4 @container">
+<div class="flex flex-col items-stretch justify-start rounded-xl bg-white dark:bg-background-dark shadow-sm border border-gray-200 dark:border-gray-700/50">
+<div class="w-full bg-center bg-no-repeat aspect-[3/1] md:aspect-[4/1] bg-cover rounded-t-xl" data-alt="Abstract blue and green gradient representing data visualization" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBLQM8vzDMzQCS2YcFIcsV3sARTsfdSkhhXwiYMaHUmAu_psumbLo6lUqKFzofQzLbuGQ-iA0R7LeAh5mDl_yTHzkMqB5kHo5KnfSXNaGAoghaI94Hwl22PVHk5OxTbJd1WQLiZGubkK6JAQvHLkBAxSF-R-pOdzqyBMFh0xMzL5in62LxTvcDt9mk3a4lllkQv6SwiuqqFeZ0xGZHNWTaIUlA-J2xENW45_JVQDOhNuMwnRbOaHJjrrSADy_1yxZYv7m_7T9wNXZ8");'></div>
+<div class="flex w-full flex-col items-stretch justify-center gap-4 p-6">
+<div>
+<p class="text-slate-900 dark:text-slate-50 text-xl font-bold leading-tight tracking-[-0.015em]">Reporte General de Plataforma - Q4 2023</p>
+<p class="text-slate-500 dark:text-slate-400 text-base font-normal leading-normal mt-1">Análisis completo del rendimiento de la plataforma, incluyendo campañas, donaciones y actividad de usuarios.</p>
+</div>
+<div class="flex flex-wrap gap-4">
+<div class="flex min-w-[158px] flex-1 flex-col gap-2 rounded-xl p-4 md:p-6 border border-gray-200 dark:border-gray-700/50 bg-background-light dark:bg-gray-800/20">
+<p class="text-slate-600 dark:text-slate-300 text-sm font-medium leading-normal">Volumen de Donaciones</p>
+<p class="text-slate-900 dark:text-slate-50 tracking-light text-2xl font-bold leading-tight">$89,450</p>
+<p class="text-green-600 dark:text-green-500 text-sm font-medium leading-normal">+12.5%</p>
+</div>
+<div class="flex min-w-[158px] flex-1 flex-col gap-2 rounded-xl p-4 md:p-6 border border-gray-200 dark:border-gray-700/50 bg-background-light dark:bg-gray-800/20">
+<p class="text-slate-600 dark:text-slate-300 text-sm font-medium leading-normal">Usuarios Activos</p>
+<p class="text-slate-900 dark:text-slate-50 tracking-light text-2xl font-bold leading-tight">4,821</p>
+<p class="text-green-600 dark:text-green-500 text-sm font-medium leading-normal">+5.1%</p>
+</div>
+<div class="flex min-w-[158px] flex-1 flex-col gap-2 rounded-xl p-4 md:p-6 border border-gray-200 dark:border-gray-700/50 bg-background-light dark:bg-gray-800/20">
+<p class="text-slate-600 dark:text-slate-300 text-sm font-medium leading-normal">Denuncias Recibidas</p>
+<p class="text-slate-900 dark:text-slate-50 tracking-light text-2xl font-bold leading-tight">12</p>
+<p class="text-red-600 dark:text-red-500 text-sm font-medium leading-normal">-25%</p>
+</div>
+</div>
+<div class="flex items-center justify-end gap-4 mt-2">
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-10 px-6 bg-gray-200 dark:bg-gray-700 text-slate-800 dark:text-slate-200 text-sm font-medium leading-normal gap-2 hover:bg-gray-300 dark:hover:bg-gray-600">
+<span class="material-symbols-outlined text-lg">download</span>
+<span class="truncate">Exportar</span>
+</button>
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-10 px-6 bg-primary text-slate-50 text-sm font-medium leading-normal gap-2 hover:bg-primary/90">
+<span class="material-symbols-outlined text-lg">analytics</span>
+<span class="truncate">Analizar Reporte</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<h2 class="text-slate-900 dark:text-slate-50 text-[22px] font-bold leading-tight tracking-[-0.015em] px-4 pb-3 pt-8">Reportes de la Plataforma</h2>
+<div class="px-4 pb-8">
+<div class="overflow-x-auto bg-white dark:bg-background-dark rounded-xl border border-gray-200 dark:border-gray-700/50">
+<table class="w-full min-w-[600px] text-left">
+<thead class="border-b border-gray-200 dark:border-gray-700/50">
+<tr>
+<th class="p-4 text-sm font-bold text-slate-600 dark:text-slate-300">Nombre del Reporte</th>
+<th class="p-4 text-sm font-bold text-slate-600 dark:text-slate-300">Categoría</th>
+<th class="p-4 text-sm font-bold text-slate-600 dark:text-slate-300">Fecha</th>
+<th class="p-4 text-sm font-bold text-slate-600 dark:text-slate-300 text-right">Acciones</th>
+</tr>
+</thead>
+<tbody>
+<tr class="border-b border-gray-200 dark:border-gray-700/50">
+<td class="p-4 text-slate-800 dark:text-slate-200 font-medium">Estado de Campañas Activas</td>
+<td class="p-4 text-slate-500 dark:text-slate-400"><span class="inline-flex items-center rounded-full bg-purple-100 dark:bg-purple-900/50 px-3 py-1 text-xs font-medium text-purple-800 dark:text-purple-300">Campañas</span></td>
+<td class="p-4 text-slate-500 dark:text-slate-400">01 Dic, 2023</td>
+<td class="p-4 text-right">
+<div class="flex justify-end gap-2"><button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-8 w-8 bg-gray-200 dark:bg-gray-700/50 text-slate-800 dark:text-slate-200 hover:bg-gray-300 dark:hover:bg-gray-600"><span class="material-symbols-outlined text-lg">analytics</span></button><button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-8 w-8 bg-gray-200 dark:bg-gray-700/50 text-slate-800 dark:text-slate-200 hover:bg-gray-300 dark:hover:bg-gray-600"><span class="material-symbols-outlined text-lg">download</span></button></div>
+</td>
+</tr>
+<tr class="border-b border-gray-200 dark:border-gray-700/50">
+<td class="p-4 text-slate-800 dark:text-slate-200 font-medium">Volumen de Donaciones por Mes</td>
+<td class="p-4 text-slate-500 dark:text-slate-400"><span class="inline-flex items-center rounded-full bg-green-100 dark:bg-green-900/50 px-3 py-1 text-xs font-medium text-green-800 dark:text-green-300">Financiero</span></td>
+<td class="p-4 text-slate-500 dark:text-slate-400">30 Nov, 2023</td>
+<td class="p-4 text-right">
+<div class="flex justify-end gap-2"><button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-8 w-8 bg-gray-200 dark:bg-gray-700/50 text-slate-800 dark:text-slate-200 hover:bg-gray-300 dark:hover:bg-gray-600"><span class="material-symbols-outlined text-lg">analytics</span></button><button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-8 w-8 bg-gray-200 dark:bg-gray-700/50 text-slate-800 dark:text-slate-200 hover:bg-gray-300 dark:hover:bg-gray-600"><span class="material-symbols-outlined text-lg">download</span></button></div>
+</td>
+</tr>
+<tr>
+<td class="p-4 text-slate-800 dark:text-slate-200 font-medium">Gestión de Denuncias</td>
+<td class="p-4 text-slate-500 dark:text-slate-400"><span class="inline-flex items-center rounded-full bg-red-100 dark:bg-red-900/50 px-3 py-1 text-xs font-medium text-red-800 dark:text-red-300">Moderación</span></td>
+<td class="p-4 text-slate-500 dark:text-slate-400">28 Nov, 2023</td>
+<td class="p-4 text-right">
+<div class="flex justify-end gap-2"><button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-8 w-8 bg-gray-200 dark:bg-gray-700/50 text-slate-800 dark:text-slate-200 hover:bg-gray-300 dark:hover:bg-gray-600"><span class="material-symbols-outlined text-lg">analytics</span></button><button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-8 w-8 bg-gray-200 dark:bg-gray-700/50 text-slate-800 dark:text-slate-200 hover:bg-gray-300 dark:hover:bg-gray-600"><span class="material-symbols-outlined text-lg">download</span></button></div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+<div class="space-y-8 mt-16">
+<div class="flex flex-wrap justify-between gap-4 p-4 items-center">
+<p class="text-slate-900 dark:text-slate-50 text-4xl font-black leading-tight tracking-[-0.033em] min-w-72">Reportes (Hospital)</p>
+</div>
+<h2 class="text-slate-900 dark:text-slate-50 text-[22px] font-bold leading-tight tracking-[-0.015em] px-4 pb-3 pt-8">Impacto de Campañas Validadas</h2>
+<div class="px-4 pb-8">
+<div class="overflow-x-auto bg-white dark:bg-background-dark rounded-xl border border-gray-200 dark:border-gray-700/50">
+<table class="w-full min-w-[600px] text-left">
+<thead class="border-b border-gray-200 dark:border-gray-700/50">
+<tr>
+<th class="p-4 text-sm font-bold text-slate-600 dark:text-slate-300">Campaña</th>
+<th class="p-4 text-sm font-bold text-slate-600 dark:text-slate-300">Fecha de Validación</th>
+<th class="p-4 text-sm font-bold text-slate-600 dark:text-slate-300">Monto Recaudado</th>
+<th class="p-4 text-sm font-bold text-slate-600 dark:text-slate-300">Donantes</th>
+<th class="p-4 text-sm font-bold text-slate-600 dark:text-slate-300"></th>
+</tr>
+</thead>
+<tbody>
+<tr class="border-b border-gray-200 dark:border-gray-700/50">
+<td class="p-4 text-slate-800 dark:text-slate-200 font-medium">Una Mano para Sofía</td>
+<td class="p-4 text-slate-500 dark:text-slate-400">15 Oct, 2023</td>
+<td class="p-4 text-green-600 dark:text-green-500 font-medium">$5,230 / $7,000</td>
+<td class="p-4 text-slate-500 dark:text-slate-400">152</td>
+<td class="p-4 text-right"><button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-8 px-3 bg-gray-200 dark:bg-gray-700/50 text-slate-800 dark:text-slate-200 text-xs font-bold leading-normal tracking-[0.015em] hover:bg-gray-300 dark:hover:bg-gray-600">Ver Detalles</button></td>
+</tr>
+<tr>
+<td class="p-4 text-slate-800 dark:text-slate-200 font-medium">Esperanza para Mateo</td>
+<td class="p-4 text-slate-500 dark:text-slate-400">02 Sep, 2023</td>
+<td class="p-4 text-green-600 dark:text-green-500 font-medium">$10,000 / $10,000</td>
+<td class="p-4 text-slate-500 dark:text-slate-400">310</td>
+<td class="p-4 text-right"><button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-8 px-3 bg-gray-200 dark:bg-gray-700/50 text-slate-800 dark:text-slate-200 text-xs font-bold leading-normal tracking-[0.015em] hover:bg-gray-300 dark:hover:bg-gray-600">Ver Detalles</button></td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+<div class="space-y-8 mt-16">
+<div class="flex flex-wrap justify-between gap-4 p-4 items-center">
+<p class="text-slate-900 dark:text-slate-50 text-4xl font-black leading-tight tracking-[-0.033em] min-w-72">Mis Reportes</p>
+</div>
+<h2 class="text-slate-900 dark:text-slate-50 text-[22px] font-bold leading-tight tracking-[-0.015em] px-4 pb-3 pt-8">Reporte de Mis Campañas</h2>
+<div class="p-4 grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="flex flex-col gap-4 rounded-xl p-6 border border-gray-200 dark:border-gray-700/50 bg-white dark:bg-background-dark">
+<h3 class="text-slate-900 dark:text-slate-50 text-lg font-bold">Una Sonrisa para Lucía</h3>
+<p class="text-slate-500 dark:text-slate-400 text-sm">Resumen del progreso de tu campaña.</p>
+<div class="flex flex-col gap-1">
+<p class="text-slate-600 dark:text-slate-300 text-sm font-medium">Monto Recaudado</p>
+<p class="text-slate-900 dark:text-slate-50 text-2xl font-bold">$8,950 <span class="text-lg text-slate-500 font-medium">/ $12,000</span></p>
+</div>
+<div class="flex flex-col gap-1">
+<p class="text-slate-600 dark:text-slate-300 text-sm font-medium">Donaciones Recibidas</p>
+<p class="text-slate-900 dark:text-slate-50 text-2xl font-bold">241</p>
+</div>
+<button class="w-full flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-10 px-4 bg-primary text-slate-50 text-sm font-bold leading-normal tracking-[0.015em] gap-2 mt-2 hover:bg-primary/90">
+<span class="material-symbols-outlined text-lg">download</span>
+<span class="truncate">Descargar Reporte</span>
+</button>
+</div>
+</div>
+</div>
+<div class="space-y-8 mt-16">
+<div class="flex flex-wrap justify-between gap-4 p-4 items-center">
+<p class="text-slate-900 dark:text-slate-50 text-4xl font-black leading-tight tracking-[-0.033em] min-w-72">Mis Donaciones</p>
+</div>
+<div class="p-4 grid grid-cols-1 md:grid-cols-2 gap-4">
+<div class="flex items-center gap-4 rounded-xl p-6 border border-gray-200 dark:border-gray-700/50 bg-white dark:bg-background-dark">
+<div class="flex-shrink-0 size-12 flex items-center justify-center bg-blue-100 dark:bg-blue-900/50 rounded-full text-primary">
+<span class="material-symbols-outlined text-3xl">volunteer_activism</span>
+</div>
+<div>
+<p class="text-slate-600 dark:text-slate-300 text-sm font-medium">Total Donado</p>
+<p class="text-slate-900 dark:text-slate-50 text-2xl font-bold">$350</p>
+</div>
+</div>
+<div class="flex items-center gap-4 rounded-xl p-6 border border-gray-200 dark:border-gray-700/50 bg-white dark:bg-background-dark">
+<div class="flex-shrink-0 size-12 flex items-center justify-center bg-purple-100 dark:bg-purple-900/50 rounded-full text-purple-600 dark:text-purple-400">
+<span class="material-symbols-outlined text-3xl">campaign</span>
+</div>
+<div>
+<p class="text-slate-600 dark:text-slate-300 text-sm font-medium">Campañas Apoyadas</p>
+<p class="text-slate-900 dark:text-slate-50 text-2xl font-bold">5</p>
+</div>
+</div>
+</div>
+<h2 class="text-slate-900 dark:text-slate-50 text-[22px] font-bold leading-tight tracking-[-0.015em] px-4 pb-3 pt-8">Historial de Donaciones</h2>
+<div class="px-4 pb-8">
+<div class="overflow-x-auto bg-white dark:bg-background-dark rounded-xl border border-gray-200 dark:border-gray-700/50">
+<table class="w-full min-w-[600px] text-left">
+<thead class="border-b border-gray-200 dark:border-gray-700/50">
+<tr>
+<th class="p-4 text-sm font-bold text-slate-600 dark:text-slate-300">Fecha</th>
+<th class="p-4 text-sm font-bold text-slate-600 dark:text-slate-300">Campaña</th>
+<th class="p-4 text-sm font-bold text-slate-600 dark:text-slate-300">Monto</th>
+<th class="p-4 text-sm font-bold text-slate-600 dark:text-slate-300"></th>
+</tr>
+</thead>
+<tbody>
+<tr class="border-b border-gray-200 dark:border-gray-700/50">
+<td class="p-4 text-slate-500 dark:text-slate-400">22 Nov, 2023</td>
+<td class="p-4 text-slate-800 dark:text-slate-200 font-medium">Una Sonrisa para Lucía</td>
+<td class="p-4 text-slate-800 dark:text-slate-200 font-medium">$50.00</td>
+<td class="p-4 text-right"><button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-8 px-3 bg-gray-200 dark:bg-gray-700/50 text-slate-800 dark:text-slate-200 text-xs font-bold leading-normal tracking-[0.015em] hover:bg-gray-300 dark:hover:bg-gray-600">Ver Recibo</button></td>
+</tr>
+<tr class="border-b border-gray-200 dark:border-gray-700/50">
+<td class="p-4 text-slate-500 dark:text-slate-400">05 Nov, 2023</td>
+<td class="p-4 text-slate-800 dark:text-slate-200 font-medium">Una Mano para Sofía</td>
+<td class="p-4 text-slate-800 dark:text-slate-200 font-medium">$100.00</td>
+<td class="p-4 text-right"><button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-8 px-3 bg-gray-200 dark:bg-gray-700/50 text-slate-800 dark:text-slate-200 text-xs font-bold leading-normal tracking-[0.015em] hover:bg-gray-300 dark:hover:bg-gray-600">Ver Recibo</button></td>
+</tr>
+<tr>
+<td class="p-4 text-slate-500 dark:text-slate-400">18 Oct, 2023</td>
+<td class="p-4 text-slate-800 dark:text-slate-200 font-medium">Todos con Javier</td>
+<td class="p-4 text-slate-800 dark:text-slate-200 font-medium">$25.00</td>
+<td class="p-4 text-right"><button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-8 px-3 bg-gray-200 dark:bg-gray-700/50 text-slate-800 dark:text-slate-200 text-xs font-bold leading-normal tracking-[0.015em] hover:bg-gray-300 dark:hover:bg-gray-600">Ver Recibo</button></td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+</main>
+</div>
+</div>
+</div>
+</div>
+
+</body></html>

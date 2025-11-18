@@ -1,0 +1,154 @@
+Listado de rutas de carpetas
+El número de serie del volumen es 6CBA-E373
+C:.
+¦   arbol.txt
+¦   build.xml
+¦   
++---build
+¦   +---empty
+¦   +---generated-sources
+¦   ¦   +---ap-source-output
+¦   +---web
+¦       ¦   index.html
+¦       ¦   
+¦       +---jsp
+¦       ¦       crearTratamiento.jsp
+¦       ¦       editarTratamiento.jsp
+¦       ¦       listarTratamientos.jsp
+¦       ¦       resultadoExistencia.jsp
+¦       ¦       tratamientoNoEncontrado.jsp
+¦       ¦       verTratamiento.jsp
+¦       ¦       
+¦       +---META-INF
+¦       ¦       context.xml
+¦       ¦       MANIFEST.MF
+¦       ¦       
+¦       +---WEB-INF
+¦           +---classes
+¦               ¦   .netbeans_automatic_build
+¦               ¦   .netbeans_update_resources
+¦               ¦   
+¦               +---dao
+¦               ¦   ¦   TratamientoDao.class
+¦               ¦   ¦   TratamientoDaoMongo.class
+¦               ¦   ¦   TratamientoDaoMysql.class
+¦               ¦   ¦   TratamientoDaoPostgre.class
+¦               ¦   ¦   
+¦               ¦   +---conexion
+¦               ¦           DatabaseConnection.class
+¦               ¦           MongoConnection.class
+¦               ¦           MysqlConnection.class
+¦               ¦           PostgreConnection.class
+¦               ¦           
+¦               +---dto
+¦               ¦       EntidadDeSaludDto.class
+¦               ¦       TratamientoDto.class
+¦               ¦       UsuarioDto.class
+¦               ¦       
+¦               +---EntidadDeSalud
+¦               +---external
+¦               ¦       EntidadDeSaludConsumer.class
+¦               ¦       
+¦               +---facade
+¦               +---factory
+¦               ¦       DatabaseConnectionFactory.class
+¦               ¦       TratamientoDaoFactory.class
+¦               ¦       
+¦               +---mapper
+¦               ¦       TratamientoMapper.class
+¦               ¦       
+¦               +---modelo
+¦               ¦       EntidadDeSalud.class
+¦               ¦       Tratamiento.class
+¦               ¦       Usuario.class
+¦               ¦       
+¦               +---presentacion
+¦               ¦       TratamientoServlet.class
+¦               ¦       
+¦               +---prototype
+¦               +---repositorio
+¦               ¦       TratamientoRepository.class
+¦               ¦       
+¦               +---servicio
+¦                   +---service
+¦                   ¦       TratamientoService.class
+¦                   ¦       
+¦                   +---serviceImpl
+¦                           TratamientoServiceImpl.class
+¦                           
++---nbproject
+¦   ¦   ant-deploy.xml
+¦   ¦   build-impl.xml
+¦   ¦   genfiles.properties
+¦   ¦   project.properties
+¦   ¦   project.xml
+¦   ¦   
+¦   +---private
+¦           private.properties
+¦           
++---src
+¦   +---conf
+¦   ¦       MANIFEST.MF
+¦   ¦       
+¦   +---java
+¦       +---dao
+¦       ¦   ¦   TratamientoDao.java
+¦       ¦   ¦   TratamientoDaoMongo.java
+¦       ¦   ¦   TratamientoDaoMysql.java
+¦       ¦   ¦   TratamientoDaoPostgre.java
+¦       ¦   ¦   
+¦       ¦   +---conexion
+¦       ¦           DatabaseConnection.java
+¦       ¦           MongoConnection.java
+¦       ¦           MysqlConnection.java
+¦       ¦           PostgreConnection.java
+¦       ¦           
+¦       +---dto
+¦       ¦       EntidadDeSaludDto.java
+¦       ¦       TratamientoDto.java
+¦       ¦       UsuarioDto.java
+¦       ¦       
+¦       +---external
+¦       ¦       EntidadDeSaludConsumer.java
+¦       ¦       
+¦       +---factory
+¦       ¦       DatabaseConnectionFactory.java
+¦       ¦       TratamientoDaoFactory.java
+¦       ¦       
+¦       +---mapper
+¦       ¦       TratamientoMapper.java
+¦       ¦       
+¦       +---modelo
+¦       ¦       EntidadDeSalud.java
+¦       ¦       Tratamiento.java
+¦       ¦       Usuario.java
+¦       ¦       
+¦       +---presentacion
+¦       ¦       TratamientoServlet.java
+¦       ¦       
+¦       +---repositorio
+¦       ¦       TratamientoRepository.java
+¦       ¦       
+¦       +---servicio
+¦           +---service
+¦           ¦       TratamientoService.java
+¦           ¦       
+¦           +---serviceImpl
+¦                   TratamientoServiceImpl.java
+¦                   
++---test
++---web
+    ¦   index.html
+    ¦   
+    +---jsp
+    ¦       crearTratamiento.jsp
+    ¦       editarTratamiento.jsp
+    ¦       listarTratamientos.jsp
+    ¦       resultadoExistencia.jsp
+    ¦       tratamientoNoEncontrado.jsp
+    ¦       verTratamiento.jsp
+    ¦       
+    +---META-INF
+    ¦       context.xml
+    ¦       
+    +---WEB-INF
